@@ -1,13 +1,13 @@
 # 👋 Hi, I’m Chris
 
-**Mobile App Developer**  
-I build mobile apps with a focus on clean UI, practical features, and learning by shipping.
+**API developer**  
+I build API's with a focus on clean UX, practical features, and learning by shipping.
 
 ---
 
 ## 🚀 What I do
-- 📱 Mobile app development
-- ⚛️ React Native & Expo
+- 📱 Mobile app development (sometimes)
+- ⚛️ API development
 - 🗄️ Supabase for backend & auth
 - 🧠 Always learning, always improving
 
@@ -17,18 +17,17 @@ Skill level: **Intermediate**
 
 ## 🧩 Featured Project
 
-### 🍌 BananaFlick
-A mobile app project I’m actively working on and iterating as I learn.
+### 👨‍💻 ATLAS-CLI
+A Command Line Interface chatbot that I am currently improving everyday and soon to implement agentic capabilities.
 
-👉 Repository: https://github.com/BananaFlick-App/BananaFlick.git
+👉 Repository: https://github.com/PSGtatitos/ATLAS-CLI.gut
 
 *(More features and improvements coming as the project evolves.)*
 
 ---
 
 ## 🔧 Tech Stack
-- React Native
-- Expo
+- Python
 - JavaScript / TypeScript
 - Supabase
 - Git & GitHub
@@ -36,14 +35,14 @@ A mobile app project I’m actively working on and iterating as I learn.
 ---
 
 ## 🌱 Currently working on
-- Improving **BananaFlick**
+- Improving **ATLAS-CLI**
 - Writing better app architecture
-- Learning more about production-ready mobile apps
+- Learning more about production-ready API's
 
 ---
 
 ## 🎯 Goals
-- Become a better mobile developer by building real apps
+- Become a better developer by building real projects
 - Learn by shipping instead of over-planning
 - Grow a solid portfolio over time
 
