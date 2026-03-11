@@ -20,7 +20,7 @@ Skill level: **Intermediate**
 ### 👨‍💻 ATLAS-CLI
 A Command Line Interface chatbot that I am currently improving everyday and soon to implement agentic capabilities.
 
-👉 Repository: https://github.com/PSGtatitos/ATLAS-CLI.gut
+👉 Repository: https://github.com/PSGtatitos/ATLAS-CLI.git
 
 *(More features and improvements coming as the project evolves.)*
 
