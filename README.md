@@ -17,10 +17,10 @@ Skill level: **Intermediate**
 
 ## 🧩 Featured Project
 
-### 👨‍💻 ATLAS-CLI
+### 👨‍💻 rubber-duck-cli
 A Command Line Interface chatbot that I am currently improving everyday and soon to implement agentic capabilities.
 
-👉 Repository: https://github.com/PSGtatitos/ATLAS-CLI.git
+👉 Repository: https://github.com/PSGtatitos/rubber-duck-cli.git
 
 *(More features and improvements coming as the project evolves.)*
 
@@ -35,7 +35,7 @@ A Command Line Interface chatbot that I am currently improving everyday and soon
 ---
 
 ## 🌱 Currently working on
-- Improving **ATLAS-CLI**
+- Improving **rubber-duck-cli**
 - Writing better app architecture
 - Learning more about production-ready API's
 
