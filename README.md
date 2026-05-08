@@ -1,54 +1,61 @@
-# 👋 Hi, I’m Chris
+# Hey, I'm Chris 👋
 
-**API developer**  
-I build API's with a focus on clean UX, practical features, and learning by shipping.
-
----
-
-## 🚀 What I do
-- 📱 Mobile app development (sometimes)
-- ⚛️ API development
-- 🗄️ Supabase for backend & auth
-- 🧠 Always learning, always improving
-
-Skill level: **Intermediate**
+16-year-old self-taught developer from Athens, Greece. I build things, ship them, and learn along the way.
 
 ---
 
-## 🧩 Featured Project
+## What I'm about
 
-### 👨‍💻 rubber-duck-cli
-A Command Line Interface chatbot that I am currently improving everyday and soon to implement agentic capabilities.
-
-👉 Repository: https://github.com/PSGtatitos/rubber-duck-cli.git
-
-*(More features and improvements coming as the project evolves.)*
+I got into coding by building stuff I actually wanted to use. No bootcamps, no courses — just projects, documentation, and a lot of trial and error. I care about clean UX, practical tools, and shipping over planning.
 
 ---
 
-## 🔧 Tech Stack
-- Python
-- JavaScript / TypeScript
-- Supabase
-- Git & GitHub
+## Featured Projects
+
+### 🌿 [Papyrus](https://github.com/PSGtatitos/papyrus)
+Animated wallpaper manager for Pop!_OS COSMIC. Sets any video as your live wallpaper and auto-themes your entire DE to match — accent color, dark/light mode, all of it. Built with Python, GTK4, mpvpaper and Pillow.
+
+> 73 installs on day one · #6 post of all time on r/unixporn
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/PSGtatitos/papyrus/main/install.sh | bash
+```
 
 ---
 
-## 🌱 Currently working on
-- Improving **rubber-duck-cli**
-- Writing better app architecture
-- Learning more about production-ready API's
+### ⚡ [rubber-duck-cli](https://github.com/PSGtatitos/rubber-duck-cli)
+A terminal AI assistant powered by Groq. Streaming responses, file context, git integration, web search, and more — all from your terminal. Published on npm with 2,700+ weekly downloads.
+
+```bash
+npm install -g rubber-duck-cli
+```
 
 ---
 
-## 🎯 Goals
-- Become a better developer by building real projects
-- Learn by shipping instead of over-planning
-- Grow a solid portfolio over time
+## Tech Stack
+
+**Languages:** JavaScript / TypeScript · Python  
+**Frontend:** React Native · GTK4  
+**Backend:** Node.js · Express · Supabase  
+**Tools:** Git · Docker · Linux · Groq SDK · Commander.js  
+**OS:** Pop!_OS 24.04 (COSMIC)
 
 ---
 
-## 🤝 Let’s connect
-Feel free to check out my repos, open an issue, or reach out through GitHub.
+## Currently working on
 
-Thanks for stopping by 🙂
+- Papyrus — multi-DE support, video preview on hover, update checker
+- rubber-duck-cli — a terminal agent for coding and more
+- explainlog — a terminal tool that explains errors and logs
+
+---
+
+## Stats that mean something
+
+- 2,700+ weekly npm downloads on rubber-duck-cli
+- 73 unique Papyrus installs on launch day
+- Projects used by people in 30+ countries
+
+---
+
+<sub>Athens, Greece · Open to collabs and feedback · Always building something</sub>
