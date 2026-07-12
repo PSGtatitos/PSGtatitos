@@ -15,7 +15,7 @@ I got into coding by building stuff I actually wanted to use. No bootcamps, no c
 ### 🌿 [Papyrus](https://github.com/PSGtatitos/papyrus)
 Animated wallpaper manager for Pop!_OS COSMIC. Sets any video as your live wallpaper and auto-themes your entire DE to match — accent color, dark/light mode, all of it. Built with Python, GTK4, mpvpaper and Pillow.
 
-> 73 installs on day one · #6 post of all time on r/unixporn
+> 73 installs on day one
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/PSGtatitos/papyrus/main/install.sh | bash
