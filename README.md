@@ -13,7 +13,7 @@ I got into coding by building stuff I actually wanted to use. No bootcamps, no c
 ## Featured Projects
 
 ### 🌿 [Papyrus](https://github.com/PSGtatitos/papyrus)
-Animated wallpaper manager for Pop!_OS COSMIC. Sets any video as your live wallpaper and auto-themes your entire DE to match — accent color, dark/light mode, all of it. Built with Python, GTK4, mpvpaper and Pillow.
+Animated wallpaper manager for COSMIC. Sets any video as your live wallpaper and auto-themes your entire DE to match — accent color, dark/light mode, all of it. Built with Python, GTK4, mpvpaper and Pillow.
 
 > 73 installs on day one
 
@@ -44,9 +44,7 @@ npm install -g rubber-duck-cli
 
 ## Currently working on
 
-- Papyrus — multi-DE support, video preview on hover, update checker
-- rubber-duck-cli — a terminal agent for coding and more
-- explainlog — a terminal tool that explains errors and logs
+- Papyrus — Wallpaper Manager for the COSMIC Desktop Environment with multi-distro support 
 
 ---
 
