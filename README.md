@@ -44,7 +44,9 @@ npm install -g rubber-duck-cli
 
 ## Currently working on
 
-- Papyrus — Wallpaper Manager for the COSMIC Desktop Environment with multi-distro support 
+- Papyrus — Wallpaper Manager for the COSMIC Desktop Environment with multi-distro support
+- Toast - A Rocket League Mod Launcher for Linux
+- A Home In Elysia - A 2D IDLE Game made in Godot Engine
 
 ---
 
